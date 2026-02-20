@@ -1,0 +1,257 @@
+{
+  "heading": "G6_Addition",
+  "topics": [
+    {
+      "heading": "Addition",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is 600 + 300?"],
+    "options": [
+      { "text": "900" },
+      { "text": "1000" },
+      { "text": "1100" },
+      { "text": "1200" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the sum of 500 + 300 + 200?"],
+    "options": [
+      { "text": "1200" },
+      { "text": "1000" },
+      { "text": "900" },
+      { "text": "800" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Find: 6520 + 3000 + 4000 = ?"],
+    "options": [
+      { "text": "9520" },
+      { "text": "13520" },
+      { "text": "10520" },
+      { "text": "12500" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Aarav adds 2,000 and 785. What is the correct sum?"],
+    "options": [
+      { "text": "2,785" },
+      { "text": "2,7850" },
+      { "text": "2,870" },
+      { "text": "2,070" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which step is wrong in this solution by breaking into parts?<br> 456 + 123 = <br>Step 1: 456 + 100 = 556 <br>Step 2: 556 + 20 = 576 <br>Step 3: 576 + 4 = 580"],
+    "options": [
+      { "text": "Step 1" },
+      { "text": "Step 3" },
+      { "text": "Step 2" },
+      { "text": "All are wrong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the correct next step:<br> Ritika breaks 427 as 400 + 20 + 7 and adds it to 362"],
+    "options": [
+      { "text": "Add 400 + 300, 20 + 60, 7 + 2" },
+      { "text": "Add 400 + 60, 20 + 30, 7 + 2" },
+      { "text": "Add 400 + 300, 20 + 20, 7 + 6" },
+      { "text": "Add 427 + 362 directly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Priya breaks 639 into 600 + 30 + 9 and adds it with 458. What is the correct breakdown of 458 to add?"],
+    "options": [
+      { "text": "500 + 50 + 8" },
+      { "text": "500 + 40 + 8" },
+      { "text": "400 + 50 + 8" },
+      { "text": "300 + 50 + 8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Ramesh adds 548 and 263 by breaking them into parts. What is the correct method?"],
+    "options": [
+      { "text": "(500+200) + (40+60) + (8+3)" },
+      { "text": "(500+300) + (40+60) + (8+3)" },
+      { "text": "(500+200) + (40+60) + (8+6)" },
+      { "text": "(500+200) + (48+63)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which of the following steps is correct when adding 504 and 276 by breaking them into parts?"],
+    "options": [
+      { "text": "(500 + 200) + (4 + 7) + (0 + 6)" },
+      { "text": "(500 + 100) + (4 + 70) + (0 + 6)" },
+      { "text": "(500 + 200) + (4 + 70) + (0 + 7)" },
+      { "text": "(500 + 200) + (0 + 70) + (4 + 6)" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Jack added 385 + 247 using breaking into parts. Which step is incorrect?<br> Step 1: (300+200) + (80+40) + (5+7) <br>Step 2: 500 + 120 + 12 <br>Step 3: 632"],
+    "options": [
+      { "text": "Step 1" },
+      { "text": "Step 2" },
+      { "text": "Step 3" },
+      { "text": "All steps are correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is 800 + 400?"],
+    "options": [
+      { "text": "900" },
+      { "text": "1200" },
+      { "text": "1000" },
+      { "text": "1400" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the sum of 200 + 300 + 400?"],
+    "options": [
+      { "text": "700" },
+      { "text": "800" },
+      { "text": "900" },
+      { "text": "600" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Find: 4567 + 3000 + 1000"],
+    "options": [
+      { "text": "8567" },
+      { "text": "5567" },
+      { "text": "7567" },
+      { "text": "9000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Meena adds 2,000 and 678. What is the correct sum?"],
+    "options": [
+      { "text": "2,678" },
+      { "text": "2,0678" },
+      { "text": "2,700" },
+      { "text": "2,600" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [" A pencil packing machine packs pencils into boxes. For every box that is placed into the machine, it automatically puts 12 extra pencils as a free bonus."],
+     "type": "table",
+    "input": ["","Pencils Input","Total Pencils in Box","24", "_____", "36", "_____","58","_____"],
+    "answer": ["36","48","70"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["Aryan breaks 562 into parts (500 + 60 + 2) to add it with 341. What is the next step?"],
+    "options": [
+      { "text": "Add 500 + 300, then 60 + 40, then 2 + 1" },
+      { "text": "Add 500 + 300, then 60 + 40, then 2 + 10" },
+      { "text": "Add 562 + 341 directly" },
+      { "text": "Add 500 + 341, then 60 + 40, then 2 + 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["A water filling station fills containers with drinking water.<br>For every container placed in the station, the machine automatically pours 20 liters of purified water."],
+    "type": "table",
+    "input": ["","Water Input<br>(liters)","Total Water<br>(liters)","45", "_____", "63", "_____","88","_____"],
+    "answer": ["65","83","108"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["Vivaan breaks 427 into 400 + 20 + 7 and adds to 358. What is the next step?"],
+    "options": [
+      { "text": "400 + 300, 20 + 50, 7 + 8" },
+      { "text": "400 + 200, 20 + 80, 7 + 9" },
+      { "text": "Add 427 + 358 directly" },
+      { "text": "400 + 350, 20 + 8, 7 + 5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["Rohan adds 478 and 329 by breaking them into parts. Which method is correct?"],
+    "options": [
+      { "text": "(400 + 300) + (70 + 20) + (8 + 9)" },
+      { "text": "(470 + 320) + (8 + 9)" },
+      { "text": "(400 + 200) + (78 + 29)" },
+      { "text": "(470 + 200) + (20 + 8)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["Correct way to add 742 and 516 by place values?"],
+    "options": [
+      { "text": "(700 + 516) + (40 + 2)" },
+      { "text": "(700 + 500) + (42 + 16)" },
+      { "text": "(740 + 510) + (2 + 6)" },
+      { "text": "(700 + 500) + (40 + 10) + (2 + 6)" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": ["Five numbers are given below:<br>22, 18, 41, 29, 8<br>Select two numbers that have a sum of 47.<br>______ and ______"],
+    "input": ["",""],
+    "answer": ["18","29"],
+    "orderNotImportant": true
+  },
+  {
+    "questionNo": 23,
+    "question": ["739,255 → 739,265<br>To change the calculator screen to show the second number, I would press:<br><drop>_____</drop> ______"],
+    "type": "drop-down",
+    "operators": ["+","-","×","÷"],
+    "input": ["",""],
+    "answer": ["+","10"]
+  },
+  {
+    "questionNo": 24,
+    "question": ["If we increase 145 by 110, the result is 255.<br>State whether the statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": ["If we increase 280 by 320, the result is 610.<br>State whether the statement is True or False."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
